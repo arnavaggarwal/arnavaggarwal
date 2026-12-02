@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Arnav
 
-<!--
-**arnavaggarwal/arnavaggarwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gen AI Engineer building AI agents in public.
 
-Here are some ideas to get you started:
+- **Building now:** Generic Medicine Finder Agent — finds cheaper, same-composition alternatives to branded medicines in India, with sources (repo coming soon)
+- **Today:** Gen AI Engineer @ Tenarai, delivering Gen AI for Fortune 500 clients
+- **Before:** Co-founded Medlr (healthtech) · Data Scientist at Accenture · 7+ years in ML & NLP
+- **Focus:** RAG, agentic AI, LLMOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+Python · LangGraph · LangChain · LangSmith · Azure OpenAI · Qdrant · Docker · Kubernetes · MLflow · FastAPI
+
+### Follow the build
+[LinkedIn](https://www.linkedin.com/in/arnavagarwalofficial/) · [X @ArnavBuildsAI](https://x.com/ArnavBuildsAI)
